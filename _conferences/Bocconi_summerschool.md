@@ -5,5 +5,5 @@ location: "Como, Italy"
 category: "summerschool"
 ---
 
-Topic: Causality and Graphical Models
-Main instructor: Professor Aad van der Vaart (Delft Institute of Applied Mathematics, TU Delft)
+- **Topic:** Causality and Graphical Models
+- **Main instructor:** Professor Aad van der Vaart (Delft Institute of Applied Mathematics, TU Delft)
