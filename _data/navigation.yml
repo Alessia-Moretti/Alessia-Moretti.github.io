@@ -33,4 +33,4 @@ main:
   #  url: /markdown/
 
   - title: "Conferences and Workshops"
-  url: /conferences/
+    url: /conferences/
