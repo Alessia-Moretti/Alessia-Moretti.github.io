@@ -1,6 +1,7 @@
 ---
 title: "Bocconi-StatML Summer School in Statistics and Probability"
-date: 2026-07-8 to 2026-07-17
+start_date: 2026-07-08
+end_date: 2026-07-17
 location: "Como, Italy"
 category: "summerschool"
 ---
