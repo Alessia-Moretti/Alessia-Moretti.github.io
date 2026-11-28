@@ -28,6 +28,8 @@ Ciudad Universitaria, Mexico City.
 
 Hosted at **Casa Matemática Oaxaca**.
 
+![Casa Matemática Oaxaca]({{ '/assets/images/messico.jpg' | relative_url }})
+
 ---
 
 ## Group Project
