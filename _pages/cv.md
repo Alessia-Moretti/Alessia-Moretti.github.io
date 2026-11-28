@@ -69,8 +69,3 @@ redirect_from:
       and bring a little creativity into everyday life.
     </p>
   </div>
-
-</div>
-    and bring a little creativity into everyday life.
-  </p>
-</div>
