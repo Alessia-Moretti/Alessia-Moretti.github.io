@@ -29,22 +29,12 @@ redirect_from:
 <h2>Background</h2>
 
 <p style="margin-bottom: 18px;">
-  <strong>Master’s in Mathematics for Data Science</strong><br>
-  <span style="color: #657078;">University of Trento</span>
-</p>
-
-<p style="margin-bottom: 22px;">
-  <strong>Bachelor’s in Mathematics</strong><br>
-  <span style="color: #657078;">University of Milano-Bicocca</span>
-</p>
-
-<p>
-  During my Master’s studies, I completed my thesis at the
-  <strong>University of Edinburgh</strong> through the
-  Erasmus Traineeship programme.
+  Before joining Bocconi, I earned a Bachelor’s degree in Mathematics from the University
+  of Milano-Bicocca and a Master’s degree in Mathematics for Data Science from the
+  University of Trento. During my Master’s studies, I completed my thesis at the 
+  University of Edinburgh through the Erasmus Traineeship programme.
 </p>
 
 <p style="margin-top: 28px; padding-top: 18px; border-top: 1px solid #dfe5e8;">
-  Feel free to get in touch — I’m always happy to discuss research
-  and explore potential collaborations!
+  Feel free to get in touch!
 </p>
