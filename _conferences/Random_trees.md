@@ -6,8 +6,7 @@ location: "Mexico City and Oaxaca, Mexico"
 category: "workshop"
 ---
 
-> Two workshops on discrete and continuous random trees,
-> from Mexico City to Oaxaca.
+Two workshops on discrete and continuous random trees, from Mexico City to Oaxaca.
 
 📅 **September 28 – October 9, 2026**  
 📍 **Mexico City & Oaxaca, Mexico**
