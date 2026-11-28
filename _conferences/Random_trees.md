@@ -7,7 +7,7 @@ category: "workshop"
 ---
 
 <div style="...">
-  <!-- <div style="padding: 18px 22px; margin: 12px 0 28px; border-left: 3px solid #52adc4; background: #f6f8fa; border-radius: 0 8px 8px 0;">
+  <div style="padding: 18px 22px; margin: 12px 0 28px; border-left: 3px solid #52adc4; background: #f6f8fa; border-radius: 0 8px 8px 0;">
   <p style="margin: 0 0 16px; font-size: 0.9em; color: #657078;">
     September 28 – October 9, 2026 · Mexico
   </p>
@@ -26,7 +26,6 @@ category: "workshop"
     Branching processes with Markovian immigration rules<br>
     <span style="color: #657078;">Víctor Rivero · CIMAT</span>
   </p>
-</div> -->
 </div>
 
 <img src="/images/messico.png"
