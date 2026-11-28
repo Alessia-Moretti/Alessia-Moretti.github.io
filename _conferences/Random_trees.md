@@ -28,7 +28,9 @@ Ciudad Universitaria, Mexico City.
 
 Hosted at **Casa Matemática Oaxaca**.
 
-![Casa Matemática Oaxaca]({{ '/assets/images/messico.png' | relative_url }})
+<img src="/images/messico.png"
+     alt="Casa Matemática Oaxaca"
+     style="display: block; width: 100%; max-width: 650px; height: auto; margin: 20px auto; border-radius: 8px;">
 
 ---
 
