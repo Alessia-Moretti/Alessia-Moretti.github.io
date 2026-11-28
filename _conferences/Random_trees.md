@@ -1,10 +1,11 @@
 ---
-title: "Bocconi-StatML Summer School in Statistics and Probability"
-start_date: 2026-07-08
-end_date: 2026-07-17
-location: "Como, Italy"
-category: "summerschool"
+title: "Discrete and Continuous Random Trees"
+start_date: 2026-09-28
+end_date: 2026-10-09
+location: "Mexico City and Oaxaca, Mexico"
+category: "workshop"
 ---
 
-- **Topic:** Causality and Graphical Models
-- **Main instructor:** Professor Aad van der Vaart (Delft Institute of Applied Mathematics, TU Delft)
+- **Main Events:** Student Satellite Workshop (Dates: September 28 – October 2, 2026; Location: Instituto de Matemáticas & IIMAS, UNAM — Ciudad Universitaria, Mexico City) and BIRS Workshop (Dates: October 4 – 9, 2026. Location: Casa Matemática Oaxaca, Oaxaca)
+- **Topic:** Discrete and Continuous Random Trees
+- **Group project:** Branching processes with Markovian immigration rules, Víctor Rivero (CIMAT)
